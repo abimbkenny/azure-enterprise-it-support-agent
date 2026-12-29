@@ -210,7 +210,4 @@ Suggestions, issue reports, and constructive feedback are welcome.
 
 ## License
 
-No license has been selected yet. Unless a license is added to this
-repository, standard copyright restrictions apply and others do not
-automatically receive permission to reuse, modify, or distribute the
-code.
+
